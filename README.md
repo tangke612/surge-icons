@@ -1,12 +1,12 @@
 # surge-icons
 
-Custom Apple Liquid Glass policy group icons (`256×256` RGBA PNG + SVG sources) for Surge on macOS, iOS, and tvOS.
+Custom Apple Liquid Glass policy group icons (`108×108` RGBA PNG, `106×106` visual bounds / `1px` margin matching `Orz-3/mini` + SVG sources) for Surge on macOS, iOS, and tvOS.
 
-| Group | Preview | CDN URL (`jsDelivr`) |
+| Group | Preview | CDN URL (`jsDelivr` · `v2`) |
 |---|---|---|
-| `BWG 🇺🇸` | ![BWG](liquid-glass/bwg.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@main/liquid-glass/bwg.png` |
-| `DMT 🇺🇸` | ![DMT](liquid-glass/dmt.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@main/liquid-glass/dmt.png` |
-| `NEB 🇺🇸` | ![NEB](liquid-glass/neb.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@main/liquid-glass/neb.png` |
-| `LSA 🇺🇸` | ![LSA](liquid-glass/lsa.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@main/liquid-glass/lsa.png` |
-| `GCP 🇺🇸` | ![GCP](liquid-glass/gcp.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@main/liquid-glass/gcp.png` |
-| `TSX` | ![TSX](liquid-glass/tsx.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@main/liquid-glass/tsx.png` |
+| `BWG 🇺🇸` | ![BWG](liquid-glass/bwg.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v2/liquid-glass/bwg.png` |
+| `DMT 🇺🇸` | ![DMT](liquid-glass/dmt.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v2/liquid-glass/dmt.png` |
+| `NEB 🇺🇸` | ![NEB](liquid-glass/neb.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v2/liquid-glass/neb.png` |
+| `LSA 🇺🇸` | ![LSA](liquid-glass/lsa.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v2/liquid-glass/lsa.png` |
+| `GCP 🇺🇸` | ![GCP](liquid-glass/gcp.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v2/liquid-glass/gcp.png` |
+| `TSX` | ![TSX](liquid-glass/tsx.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v2/liquid-glass/tsx.png` |
