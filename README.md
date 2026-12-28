@@ -10,3 +10,6 @@ Custom Apple Liquid Glass policy group icons (`108×108` RGBA PNG, `106×106` vi
 | `LSA 🇺🇸` | ![LSA](liquid-glass/lsa.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v2/liquid-glass/lsa.png` |
 | `GCP 🇺🇸` | ![GCP](liquid-glass/gcp.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v2/liquid-glass/gcp.png` |
 | `TSX` | ![TSX](liquid-glass/tsx.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v2/liquid-glass/tsx.png` |
+| `GPT` (Codex Dark · default) | ![GPT](liquid-glass/gpt.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v3/liquid-glass/gpt.png` |
+| `GPT` (Codex Light alt) | ![GPT Light](liquid-glass/gpt-light.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v3/liquid-glass/gpt-light.png` |
+| `GPT` (Codex Frameless alt) | ![GPT Cloud](liquid-glass/gpt-cloud.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v3/liquid-glass/gpt-cloud.png` |
