@@ -13,3 +13,4 @@ Custom Apple Liquid Glass policy group icons (`108×108` RGBA PNG, `106×106` vi
 | `GPT` (Current ChatGPT App) | ![GPT](liquid-glass/gpt.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v4/liquid-glass/gpt.png` |
 | `GPT` (Codex Light alt) | ![GPT Light](liquid-glass/gpt-light.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v3/liquid-glass/gpt-light.png` |
 | `GPT` (Codex Frameless alt) | ![GPT Cloud](liquid-glass/gpt-cloud.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v3/liquid-glass/gpt-cloud.png` |
+| `Proxy` (Starlink × Great Wall × 3D China · CN1-B) | ![Proxy](liquid-glass/proxy.png) | `https://cdn.jsdelivr.net/gh/tangke612/surge-icons@v5/liquid-glass/proxy.png` |
